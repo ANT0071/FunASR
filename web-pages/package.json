@@ -8,16 +8,16 @@
         "example": "vue-cli-service build --env VUE_APP_frontendConfigUrl=/template-vue/frontend-config-dev.json --env NODE_ENV=production"
     },
     "dependencies": {
-        "ant-design-vue": "1.7.5",
+        "ant-design-vue": "4.2.6",
         "@liveqing/liveplayer": "2.7.10",
-        "axios": "0.19.2",
+        "axios": "0.30.2",
         "core-js": "3.22.5",
         "mockjs": "1.1.0",
-        "vue": "2.6.14",
+        "vue": "3.5.22",
         "vue-router": "3.5.3",
-        "vuex": "3.6.2",
-        "swiper": "5.4.5",
-        "vuex-persistedstate": "3.0.1"
+        "vuex": "4.1.0",
+        "swiper": "6.5.1",
+        "vuex-persistedstate": "4.1.0"
     },
     "devDependencies": {
         "@babel/core": "7.17.10",
@@ -30,7 +30,7 @@
         "@vue/eslint-config-standard": "6.1.0",
         "babel-plugin-component": "1.1.1",
         "babel-plugin-import": "1.12.2",
-        "compression-webpack-plugin": "3.1.0",
+        "compression-webpack-plugin": "11.1.0",
         "css-unicode-loader": "1.0.3",
         "eslint": "7.32.0",
         "eslint-plugin-import": "2.26.0",
@@ -39,6 +39,6 @@
         "eslint-plugin-vue": "8.7.1",
         "sass": "1.51.0",
         "sass-loader": "12.6.0",
-        "vue-template-compiler": "2.6.14"
+        "vue-template-compiler": "2.7.16"
     }
 }
